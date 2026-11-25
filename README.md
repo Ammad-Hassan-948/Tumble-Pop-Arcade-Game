@@ -1,1 +1,1 @@
-Programming Fundamentals Course Project. An Arcade Multi-level Shooter game.
+ An Arcade Multi-level Shooter game.
